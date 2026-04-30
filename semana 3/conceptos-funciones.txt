@@ -1,47 +1,47 @@
 Conceptos básicos de funciones – Semana 3 Día 2
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Samuel Fermin
+Fecha: 29/04
+Nombre de la rama: samuel_fermin
 
 Responde con tus propias palabras.
 
 1. ¿Qué es una función en JavaScript?
 
-Respuesta:
+Respuesta: Es un bloque de código diseñado para realizar una tarea específica.
 
 2. ¿Para qué sirve organizar instrucciones dentro de una función?
 
-Respuesta:
+Respuesta: Sirve para que el código sea más ordenado, reutilizable y fácil de leer.
 
 3. ¿Qué significa entrada en una función?
 
-Respuesta:
+Respuesta: Son los datos que la función recibe para poder trabajar. Se conocen técnicamente como parámetros o argumentos.
 
 4. ¿Qué significa proceso en una función?
 
-Respuesta:
+Respuesta: Es el conjunto de instrucciones que ocurren dentro del cuerpo de la función { ... }.
 
 5. ¿Qué significa salida en una función?
 
-Respuesta:
+Respuesta: Es el resultado final que la función entrega después de procesar la información.
 
 6. ¿Qué hace return en una función?
 
-Respuesta:
+Respuesta: Devolver un valor específico al lugar donde se llamó la función o detener la ejecución de la función inmediatamente (nada de lo que esté debajo del return se ejecutará).
 
 7. ¿Qué hace el comando npm init -y?
 
-Respuesta:
+Respuesta: Inicializa un nuevo proyecto de Node.js de forma rápida. La bandera -y (yes) le dice a la terminal que acepte todas las configuraciones por defecto automáticamente, sin hacernos preguntas de configuración.
 
 8. ¿Qué archivo se crea al ejecutar npm init -y?
 
-Respuesta:
+Respuesta: package.json
 
 9. ¿Por qué una función puede ayudar a repetir una decisión sin escribir todo de nuevo?
 
-Respuesta:
+Respuesta: Porque dentro de una función puedes programar una estructura lógica (como un if/else).
 
 10. ¿Cómo se relaciona una función con un proceso comunitario claro?
 
-Respuesta:
+Respuesta: Al igual que en una comunidad donde cada persona tiene un rol específico (el panadero hace pan, el médico cura), las funciones permiten que cada parte del código tenga una responsabilidad única.g
